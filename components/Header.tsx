@@ -1,0 +1,2 @@
+import Link from 'next/link';
+export default function Header(){return <header className="site-header"><div className="container nav-wrap"><Link href="/" className="brand"><span className="brand-mark">B</span>Bussigo</Link><nav><Link href="/data-converters">Data converters</Link><Link href="/finance-calculators">Finance</Link><Link href="/civil-engineering-calculators">Construction</Link><Link href="/bank-statement-converter">Bank statements</Link></nav><Link className="nav-cta" href="/#tools">Explore tools <span>↗</span></Link></div></header>}

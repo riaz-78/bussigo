@@ -1,0 +1,6 @@
+[
+  {"date":"2026-01-02","description":"Opening balance","amount":"0.00","balance":"1250.00"},
+  {"date":"2026-01-03","description":"Office supplies","amount":"-45.50","balance":"1204.50"},
+  {"date":"2026-01-05","description":"Client payment","amount":"600.00","balance":"1804.50"},
+  {"date":"2026-01-07","description":"Internet service","amount":"-35.00","balance":"1769.50"}
+]

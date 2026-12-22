@@ -1,0 +1,15 @@
+# Bussigo
+
+Bussigo provides free online calculators and file converters for business, finance, spreadsheets, bank statement text extraction and construction estimates.
+
+## Tool categories
+- Data converters: Excel, CSV, JSON and PDF text extraction.
+- Finance calculators: percentage, profit margin, EMI, loan interest, compound interest, ROI, break-even and discounts.
+- Construction calculators: concrete, brick, area and steel weight estimates.
+- Bank statement tools: text-based PDF statement extraction to Excel or CSV; scanned PDF OCR is not supported.
+
+## Important limitations
+- File conversion is performed in the user's browser.
+- PDF extraction requires selectable text; OCR is not provided.
+- Bank statement parsing is heuristic and must be checked against the original document.
+- Calculator results are estimates, not professional advice.
